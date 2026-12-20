@@ -24,7 +24,7 @@ Hashr calculates CRC32, MD5, SHA-1 and SHA-256 in one pass over a file or stream
 
 A programming language and compiler that does for speed what Rust does for safety. It guarantees that vector operations compile to SIMD instructions or the build fails. Explicit `slow {}` blocks mark scalar code that the x86 scheduler can interleave with vector work.
 
-[Try the playground](https://kambr.over-yonder.tech/docs/playground/#lesson-13) · [Run the four-checksum benchmark](https://github.com/overyonder/kambr/tree/main/demo/hashr) · [Install the Tree-sitter grammar](https://github.com/overyonder/tree-sitter-kambr)
+[Try the playground](https://kambr-lang.org/docs/playground/#lesson-13) · [Run the four-checksum benchmark](https://github.com/overyonder/kambr/tree/main/demo/hashr) · [Install the Tree-sitter grammar](https://github.com/overyonder/tree-sitter-kambr)
 
 ---
 
