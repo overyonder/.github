@@ -4,7 +4,7 @@ We built these tools while optimising [Archivist](https://archivist.over-yonder.
 
 ### [Skjár](https://github.com/rakelang/skjar) draws the library
 
-Try the [theme browser](https://skjar.dev/) and drag the scrollbar to the millionth row. Skjár lays out the controls in one pass and draws a window in one Vulkan call. Bring your own renderer and use just the layout and input code with `skjar/headless`.
+Try the [theme browser](https://skjar.dev/themes/) and drag the scrollbar to the millionth row. Skjár lays out the controls in one pass and draws a window in one Vulkan call. Bring your own renderer and use just the layout and input code with `skjar/headless`.
 
 [Build a window in Odin](https://skjar.dev/tutorial/) · [How the renderer works](https://archivist.over-yonder.tech/vulkan-and-odin?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-renderer#raw-vulkan)
 
