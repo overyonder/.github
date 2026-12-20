@@ -6,25 +6,25 @@ We’re an engineering studio in Sydney. We build software for people with big c
 
 [![Built for Archivist · Skjár, Hashr and Kambr](family.png)](https://archivist.over-yonder.tech/tools?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-banner)
 
-[Archivist](https://archivist.over-yonder.tech/?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-product) is our game launcher. To make it faster, we built two libraries for Odin and a language for writing SIMD kernels. You can use each on its own.
+[Archivist](https://archivist.over-yonder.tech/?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-product) is our game launcher. We built two Odin libraries and a SIMD compiler while working on Archivist. Each works on its own.
 
-### [Skjár](https://github.com/overyonder/skjar) draws the library
+### [Skjár](https://github.com/overyonder/skjar)
 
-Try the [theme browser](https://skjar.dev/themes/) and drag the scrollbar to the millionth row. Skjár lays out the controls in one pass and draws a window in one Vulkan call. Bring your own renderer and use just the layout and input code with `skjar/headless`.
+An immediate-mode GUI toolkit for Odin. Skjár lays out controls in one pass and batches the drawing commands for Vulkan. You can also import `skjar/headless` on its own for layout, input and scrolling with your own renderer.
 
-[Build a window in Odin](https://skjar.dev/tutorial/) · [How the renderer works](https://archivist.over-yonder.tech/vulkan-and-odin?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-renderer#raw-vulkan)
+[Try the theme browser](https://skjar.dev/themes/) · [Build a window in Odin](https://skjar.dev/tutorial/) · [How the renderer works](https://archivist.over-yonder.tech/vulkan-and-odin?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-renderer#raw-vulkan)
 
-### [Hashr](https://github.com/overyonder/hashr) identifies each file
+### [Hashr](https://github.com/overyonder/hashr)
 
-One catalogue wants an MD5. Another wants a SHA-1. Give Hashr the bytes as you unpack a disc image and it can calculate both, along with CRC32 and SHA-256, in one pass.
+An Odin library that computes any combination of CRC-32 (IEEE), MD5, SHA-1 and SHA-256 over a buffer or stream in one pass. On supported x86-64 CPUs, Hashr uses a loop compiled by Kambr to calculate all four on one thread. You only need Odin to build it.
 
 [Hash your first file](https://github.com/overyonder/hashr#hashing-in-chunks) · [Compare two CPUs](https://archivist.over-yonder.tech/hashing?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-benchmarks#cpu-benchmark)
 
-### [Kambr](https://github.com/overyonder/kambr) compiles SIMD kernels
+### [Kambr](https://github.com/overyonder/kambr)
 
-What can a CPU do while a step in MD5 waits for the previous result? We wrote the four-checksum loop in Kambr to find out. Interleaving independent scalar and vector instructions cut median CPU time from 97.1 to 76.0 ms for 64 MiB on one Ryzen 7 5800X3D thread.
+A programming language and compiler that does for speed what Rust does for safety. It guarantees that vector operations compile to SIMD instructions or the build fails. Explicit `slow {}` blocks mark scalar code that the x86 scheduler can interleave with vector work.
 
-[Try both schedules](https://kambr.over-yonder.tech/docs/playground/#lesson-13) · [Run the benchmark](https://github.com/overyonder/kambr/tree/main/demo/hashr) · [Install the grammar](https://github.com/overyonder/tree-sitter-kambr)
+[Try the playground](https://kambr.over-yonder.tech/docs/playground/#lesson-13) · [Run the four-checksum benchmark](https://github.com/overyonder/kambr/tree/main/demo/hashr) · [Install the Tree-sitter grammar](https://github.com/overyonder/tree-sitter-kambr)
 
 ---
 
