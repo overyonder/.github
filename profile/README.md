@@ -2,6 +2,8 @@
 
 We’re an engineering studio in Sydney. We build software for people with big collections and help teams find out where their programs spend their time.
 
+[Join us on Discord](https://discord.gg/v26xkGUBwX) to talk about our projects or ask a question about Spacetime to Software.
+
 ## Built for Archivist
 
 [![Built for Archivist · Skjár, Hashr and Kambr](family.png)](https://archivist.over-yonder.tech/tools?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-banner)
