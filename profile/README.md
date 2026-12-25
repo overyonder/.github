@@ -30,4 +30,4 @@ A programming language and compiler that does for speed what Rust does for safet
 
 ---
 
-[Try all three tools](https://archivist.over-yonder.tech/tools?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-footer) · [Browse the three repositories](https://github.com/search?q=org%3Aoveryonder+topic%3Aarchivist-tools&type=repositories)
+[Try all three tools](https://archivist.over-yonder.tech/tools?utm_source=github&utm_medium=organic-social&utm_campaign=archivist-tools&utm_content=org-footer) · [Browse the three repositories](https://github.com/search?q=org%3Aoveryonder+topic%3Aarchivist-tools&type=repositories) · [r/ArchivistLauncher](https://www.reddit.com/r/ArchivistLauncher/)
